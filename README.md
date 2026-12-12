@@ -61,4 +61,4 @@ jax_riscv/
 
 ## Author
 
-Built for undergraduate applications to KAIST, DGIST, NTU, NTHU, NYCU, NYSYU
+Pratham vats  ~ Pratham4v
