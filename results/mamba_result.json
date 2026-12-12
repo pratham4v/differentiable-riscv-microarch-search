@@ -1,0 +1,28 @@
+{
+  "workload": "mamba",
+  "timestamp": "2026-12-12T08:29:56.105301",
+  "config": {
+    "workload": "mamba",
+    "steps": 50,
+    "learning_rate": 1.0,
+    "lambda_energy": 0.1,
+    "lambda_area": 0.01,
+    "lambda_latency": 1.0,
+    "seed": 42,
+    "log_interval": 20,
+    "output_dir": "results"
+  },
+  "final_params": {
+    "pipeline_stages": 5,
+    "issue_width": 1,
+    "vector_lanes": 1,
+    "vlen": 256,
+    "elen": 32,
+    "l1_size_kb": 32,
+    "l2_size_kb": 512
+  },
+  "final_cost": 0.0012799903051927686,
+  "final_latency_ms": 0.00045253048301674426,
+  "final_energy_mj": 0.0021438337862491608,
+  "final_area_mm2": 0.61961430311203
+}

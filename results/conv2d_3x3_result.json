@@ -1,0 +1,28 @@
+{
+  "workload": "conv2d_3x3",
+  "timestamp": "2026-12-12T08:29:56.118302",
+  "config": {
+    "workload": "conv2d_3x3",
+    "steps": 50,
+    "learning_rate": 1.0,
+    "lambda_energy": 0.1,
+    "lambda_area": 0.01,
+    "lambda_latency": 1.0,
+    "seed": 42,
+    "log_interval": 20,
+    "output_dir": "results"
+  },
+  "final_params": {
+    "pipeline_stages": 5,
+    "issue_width": 1,
+    "vector_lanes": 1,
+    "vlen": 256,
+    "elen": 32,
+    "l1_size_kb": 32,
+    "l2_size_kb": 512
+  },
+  "final_cost": 0.0010171293979510665,
+  "final_latency_ms": 0.00027241255156695843,
+  "final_energy_mj": 0.0012877857079729438,
+  "final_area_mm2": 0.6195991039276123
+}

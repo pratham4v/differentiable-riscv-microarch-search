@@ -1,0 +1,28 @@
+{
+  "workload": "gemm_64x64x32",
+  "timestamp": "2026-12-12T08:29:56.116654",
+  "config": {
+    "workload": "gemm_64x64x32",
+    "steps": 50,
+    "learning_rate": 1.0,
+    "lambda_energy": 0.1,
+    "lambda_area": 0.01,
+    "lambda_latency": 1.0,
+    "seed": 42,
+    "log_interval": 20,
+    "output_dir": "results"
+  },
+  "final_params": {
+    "pipeline_stages": 5,
+    "issue_width": 1,
+    "vector_lanes": 1,
+    "vlen": 256,
+    "elen": 32,
+    "l1_size_kb": 32,
+    "l2_size_kb": 512
+  },
+  "final_cost": 0.00221352674998343,
+  "final_latency_ms": 0.001092387828975916,
+  "final_energy_mj": 0.005176765378564596,
+  "final_area_mm2": 0.6194092035293579
+}
